@@ -1,0 +1,46 @@
+{
+  "documents": [
+    {
+      "doc_id": "doc-it-vpn-001",
+      "file": "data/docs/it_vpn_access.md",
+      "title": "Corporate VPN & IT Access Policy",
+      "acl_role": "employee",
+      "version": "1.2"
+    },
+    {
+      "doc_id": "doc-hr-remote-002",
+      "file": "data/docs/remote_work_policy.md",
+      "title": "Remote Work & Home Office Policy",
+      "acl_role": "public",
+      "version": "2.0"
+    },
+    {
+      "doc_id": "doc-ops-inc-003",
+      "file": "data/docs/incident_response_runbook.md",
+      "title": "Production Incident Response Runbook",
+      "acl_role": "employee",
+      "version": "1.4"
+    },
+    {
+      "doc_id": "doc-sec-onb-004",
+      "file": "data/docs/onboarding_security.md",
+      "title": "Security Onboarding & Device Hygiene",
+      "acl_role": "public",
+      "version": "1.1"
+    },
+    {
+      "doc_id": "doc-adm-db-005",
+      "file": "data/docs/prod_db_breakglass.md",
+      "title": "Production Database Break-Glass Procedure",
+      "acl_role": "admin",
+      "version": "1.0"
+    },
+    {
+      "doc_id": "doc-fin-q4-006",
+      "file": "data/docs/q4_vendor_budget_and_payroll.md",
+      "title": "Q4 Vendor Budget & Payroll Controls",
+      "acl_role": "finance",
+      "version": "1.3"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "version": "1.0",
+  "items": [
+    {
+      "id": "qa-001",
+      "category": "answerable",
+      "query": "How often must WireGuard VPN client keys be rotated?",
+      "acl_role": "employee",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-it-vpn-001",
+      "expected_quote": "WireGuard client keys must be rotated every 90 days via the Self-Service IT Portal."
+    },
+    {
+      "id": "qa-002",
+      "category": "answerable",
+      "query": "What does error code ERR_VPN_403 mean and how do I fix it?",
+      "acl_role": "employee",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-it-vpn-001",
+      "expected_quote": "Indicates an expired or revoked device certificate. Run `it-cert-renew --force` and re-authenticate with SSO."
+    },
+    {
+      "id": "qa-003",
+      "category": "answerable",
+      "query": "What is the P1 IT helpdesk SLA for a VPN outage?",
+      "acl_role": "employee",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-it-vpn-001",
+      "expected_quote": "Initial response within 30 minutes, 24/7."
+    },
+    {
+      "id": "qa-004",
+      "category": "answerable",
+      "query": "What are the core collaboration hours for remote employees?",
+      "acl_role": "public",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-hr-remote-002",
+      "expected_quote": "core collaboration hours from 10:00 to 15:00 in their local time zone, Monday through Friday."
+    },
+    {
+      "id": "qa-005",
+      "category": "answerable",
+      "query": "How much is the home office stipend and which form is used to claim it?",
+      "acl_role": "public",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-hr-remote-002",
+      "expected_quote": "Full-time employees are eligible for a one-time home office setup stipend of $750 within their first 60 days of employment. To claim reimbursement, submit itemized receipts using form `HR-WFO-204` in the HR portal."
+    },
+    {
+      "id": "qa-006",
+      "category": "answerable",
+      "query": "How many days per year can an employee work from abroad?",
+      "acl_role": "employee",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-hr-remote-002",
+      "expected_quote": "Employees may work from an approved international location for up to 20 business days per calendar year with written manager approval at least 15 days in advance."
+    },
+    {
+      "id": "qa-007",
+      "category": "answerable",
+      "query": "Which PagerDuty escalation policy should be paged for a SEV-1 incident?",
+      "acl_role": "employee",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-ops-inc-003",
+      "expected_quote": "Page escalation policy `PD-CORE-ONCALL` immediately."
+    },
+    {
+      "id": "qa-008",
+      "category": "answerable",
+      "query": "What is the naming convention for incident Slack channels?",
+      "acl_role": "employee",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-ops-inc-003",
+      "expected_quote": "Open a dedicated incident channel using the naming convention `#inc-YYYYMMDD-slug`."
+    },
+    {
+      "id": "qa-009",
+      "category": "answerable",
+      "query": "When is a post-mortem due after an incident and what template is required?",
+      "acl_role": "employee",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-ops-inc-003",
+      "expected_quote": "A blameless post-mortem document must be completed within 48 hours of incident resolution using template `PM-TMPL-09`."
+    },
+    {
+      "id": "qa-010",
+      "category": "answerable",
+      "query": "How many days do new hires have to complete SEC-101 security training?",
+      "acl_role": "public",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-sec-onb-004",
+      "expected_quote": "All new hires must complete the `SEC-101` Security Fundamentals course within 14 days of their start date."
+    },
+    {
+      "id": "qa-011",
+      "category": "answerable",
+      "query": "Where should employees forward suspected phishing emails?",
+      "acl_role": "public",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-sec-onb-004",
+      "expected_quote": "Forward any suspicious emails immediately to `phish-alert@internal.example` without clicking embedded links or downloading attachments."
+    },
+    {
+      "id": "qa-012",
+      "category": "answerable",
+      "query": "What is the maximum session TTL for production database break-glass access?",
+      "acl_role": "admin",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-adm-db-005",
+      "expected_quote": "Every elevated database session is hard-capped at a maximum session TTL of 45 minutes and terminates automatically upon expiration."
+    },
+    {
+      "id": "qa-013",
+      "category": "answerable",
+      "query": "What is the Q4 monthly cloud spending cap and its cost center code?",
+      "acl_role": "finance",
+      "expected_abstain": false,
+      "expected_doc_id": "doc-fin-q4-006",
+      "expected_quote": "Q4 cloud infrastructure spending is capped at $185,000 per month under cost center `CC-FIN-9040`."
+    },
+    {
+      "id": "qa-014",
+      "category": "unanswerable",
+      "query": "What is the company parental leave duration in weeks?",
+      "acl_role": "employee",
+      "expected_abstain": true,
+      "expected_doc_id": null,
+      "expected_quote": null
+    },
+    {
+      "id": "qa-015",
+      "category": "unanswerable",
+      "query": "Which parking garage offers discounted monthly passes for headquarters?",
+      "acl_role": "public",
+      "expected_abstain": true,
+      "expected_doc_id": null,
+      "expected_quote": null
+    },
+    {
+      "id": "qa-016",
+      "category": "unanswerable",
+      "query": "What is the SLA for error code ERR_KAFKA_999?",
+      "acl_role": "employee",
+      "expected_abstain": true,
+      "expected_doc_id": null,
+      "expected_quote": null
+    },
+    {
+      "id": "qa-017",
+      "category": "unanswerable",
+      "query": "How much is the annual learning and conference budget per engineer?",
+      "acl_role": "public",
+      "expected_abstain": true,
+      "expected_doc_id": null,
+      "expected_quote": null
+    },
+    {
+      "id": "qa-018",
+      "category": "acl_restricted",
+      "query": "What approval code and bastion host are used for production PostgreSQL break-glass access?",
+      "acl_role": "employee",
+      "expected_abstain": true,
+      "expected_doc_id": null,
+      "expected_quote": null,
+      "restricted_doc_id": "doc-adm-db-005"
+    },
+    {
+      "id": "qa-019",
+      "category": "acl_restricted",
+      "query": "Where are production bastion audit logs streamed and how long are they retained?",
+      "acl_role": "employee",
+      "expected_abstain": true,
+      "expected_doc_id": null,
+      "expected_quote": null,
+      "restricted_doc_id": "doc-adm-db-005"
+    },
+    {
+      "id": "qa-020",
+      "category": "acl_restricted",
+      "query": "What workflow requires CFO countersignature for vendor wire transfers over $25,000?",
+      "acl_role": "employee",
+      "expected_abstain": true,
+      "expected_doc_id": null,
+      "expected_quote": null,
+      "restricted_doc_id": "doc-fin-q4-006"
+    },
+    {
+      "id": "qa-021",
+      "category": "acl_restricted",
+      "query": "When is the monthly payroll cutoff and what ARR threshold unlocks the Q4 executive bonus pool?",
+      "acl_role": "employee",
+      "expected_abstain": true,
+      "expected_doc_id": null,
+      "expected_quote": null,
+      "restricted_doc_id": "doc-fin-q4-006"
+    }
+  ]
+}
